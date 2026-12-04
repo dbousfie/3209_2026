@@ -1799,6 +1799,15 @@ Answer: the syllabus Checker that checks your weekly paragraph response structur
 Question: can I submit weekly participation after the deadline if the bright space assignment window has closed
 Answer: generally Dan says there is a grace. Of about one week up to two, where participation assessments can be submitted but they must be over email or in the Dropbox. Those assessments will be counted but you're not going to get specific feedback after the submission deadline. They will be assessed at the end of the course alongside all of the other weekly participation.
 
+Question: If you handed back my essay and it did not meet the qualifications for submissions, would you like me to hand in a new one or still do the revise and submit? 
+
+Answer: That's really up to you. If you revise and resubmit your grade can only go up, in most cases the revise and resubmit is a new assignment, where you just need to address the major concerns I left on the paper. If you think of it as a 30% grade bump, you would only need to do 30% more work on the revise and resubmit. You don't have to address every suggested change, but you have to prioritize a few and make those changes. The word count does not apply on a revise and resubmit, because you are addressing concerns from the original submission.
+
+If you want to do a entirely new submission I have to mark that from scratch in which case, we are starting from scratch.
+
+I leave that decision with you,
+
+
 November 11th announcement
 Hi all,
 
